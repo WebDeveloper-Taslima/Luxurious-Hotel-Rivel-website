@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Rivel - Luxury Nature Retreat in Costa Rica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <svg class="nav-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                <div class="brand-text">
+                    <h1>Hotel Rivel</h1>
+                    <p>Restaurant & Nature Retreat</p>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#accommodations" class="nav-link">Accommodations</a>
+                <a href="#experiences" class="nav-link">Experiences</a>
+                <a href="#restaurant" class="nav-link">Restaurant</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn-primary">Book Now</button>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="#story" class="mobile-nav-link">Our Story</a>
+                <a href="#accommodations" class="mobile-nav-link">Accommodations</a>
+                <a href="#experiences" class="mobile-nav-link">Experiences</a>
+                <a href="#restaurant" class="mobile-nav-link">Restaurant</a>
+                <a href="#gallery" class="mobile-nav-link">Gallery</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <button class="btn-primary mobile-book-btn">Book Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Booking Widget -->
+    <div class="floating-booking" id="floatingBooking">
+        <h3>Check Availability</h3>
+        <div class="booking-form">
+            <div class="booking-row">
+                <div class="booking-field">
+                    <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span>Check-in</span>
+                </div>
+                <div class="booking-field">
+                    <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span>Check-out</span>
+                </div>
+            </div>
+            <div class="booking-field">
+                <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <span>2 Guests</span>
+            </div>
+            <button class="btn-primary">Check Rates</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-background"></div>
+        
+        <div class="hero-content">
+            <h1 style="padding-top: 150px;" class="hero-title">
+                Your Ultimate Reset
+                <span class="hero-subtitle">in the Heart of Costa Rica</span>
+            </h1>
+            <p class="hero-description">
+                Experience luxury, authenticity, and the pure essence of Pura Vida at our exclusive nature retreat in Turrialba.
+            </p>
+            
+            <!-- Hero Booking Form -->
+            <div class="hero-booking-form">
+                <div class="booking-grid">
+                    <div class="booking-input-group">
+                        <label>Check-in</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                            <input type="date" class="booking-input">
+                        </div>
+                    </div>
+                    <div class="booking-input-group">
+                        <label>Check-out</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                            <input type="date" class="booking-input">
+                        </div>
+                    </div>
+                    <div class="booking-input-group">
+                        <label>Guests</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <select class="booking-input">
+                                <option>2 Guests</option>
+                                <option>1 Guest</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="booking-button-group">
+                        <button class="btn-primary btn-large">Check Availability</button>
+                    </div>
+                </div>
+                <p class="booking-guarantee">
+                    Best rate guarantee • Free cancellation up to 24 hours
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content">
+                    <h2 class="section-title">The Rivel Difference</h2>
+                    <div class="story-text">
+                        <p>
+                            Hotel Rivel is more than a destination—it's a <strong>transformative experience</strong> rooted in Costa Rica's most authentic values. As a non-profit organization proudly run by Costa Ricans, we offer you an unparalleled connection to the true spirit of Pura Vida.
+                        </p>
+                        <p>
+                            Nestled in the pristine landscapes of Turrialba, our luxury nature retreat combines world-class hospitality with genuine local culture. From our farm-to-table restaurant featuring ingredients from our own coffee plants and free-range chickens, to our curated nature experiences, every moment is designed for your ultimate reset.
+                        </p>
+                        <p>
+                            When you stay with us, you're not just a guest—you're part of our mission to preserve Costa Rica's natural beauty while providing life-changing experiences that nurture both soul and community.
+                        </p>
+                    </div>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Costa Rican Owned</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Non-Profit</div>
+                            <div class="stat-label">Community Driven</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Sustainable</div>
+                            <div class="stat-label">Eco-Conscious</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.pexels.com/photos/1450361/pexels-photo-1450361.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Costa Rican landscape">
+                    <div class="story-badge">
+                        <div class="badge-content">
+                            <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                            <div>
+                                <div class="badge-title">Pura Vida</div>
+                                <div class="badge-subtitle">Pure Life Philosophy</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations -->
+    <section id="accommodations" class="accommodations-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Luxury Accommodations</h2>
+                <p class="section-description">
+                    Choose from our exclusive lodges, each designed to provide ultimate comfort while maintaining harmony with the surrounding nature.
+                </p>
+            </div>
+
+            <div class="accommodations-grid">
+                <!-- Sky Lodge -->
+                <div class="accommodation-card">
+                    <div class="card-image" style="background-image: url('https://images.pexels.com/photos/1134176/pexels-photo-1134176.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop')"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Sky Lodge</h3>
+                        <p class="card-description">
+                            Elevated luxury with panoramic mountain views. Features a private deck, premium linens, and floor-to-ceiling windows that bring the outside in.
+                        </p>
+                        <ul class="card-features">
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Private deck with mountain views
+                            </li>
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Premium bedding & amenities
+                            </li>
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Coffee station with local beans
+                            </li>
+                        </ul>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-amount">$290</span>
+                                <span class="price-period">/night</span>
+                            </div>
+                            <button class="btn-secondary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- River Lodge -->
+                <div class="accommodation-card">
+                    <div class="card-image" style="background-image: url('https://images.pexels.com/photos/1134166/pexels-photo-1134166.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop')"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">River Lodge</h3>
+                        <p class="card-description">
+                            Riverside tranquility with the soothing sounds of flowing water. Features a private terrace and direct access to nature trails.
+                        </p>
+                        <ul class="card-features">
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Riverside location with private terrace
+                            </li>
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Direct trail access for hiking
+                            </li>
+                            <li>
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                Natural soundscape for relaxation
+                            </li>
+                        </ul>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-amount">$260</span>
+                                <span class="price-period">/night</span>
+                            </div>
+                            <button class="btn-secondary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences -->
+    <section id="experiences" class="experiences-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Curated Nature Experiences</h2>
+                <p class="section-description">
+                    Discover Costa Rica's incredible biodiversity through our expertly guided adventures and immersive cultural experiences.
+                </p>
+            </div>
+
+            <div class="experiences-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 7h.01"/>
+                            <path d="M3.4 18H12l8-8a1.5 1.5 0 0 0-2.12-2.12L9 16.6"/>
+                            <path d="M14.5 13.5L16 15"/>
+                            <path d="M10.5 17.5L12 19"/>
+                        </svg>
+                    </div>
+                    <h3 class="experience-title">Premium Bird Watching</h3>
+                    <p class="experience-description">
+                        Guided tours with expert naturalists to spot exotic species including toucans, quetzals, and hummingbirds in their natural habitat.
+                    </p>
+                    <div class="experience-price">Starting at $85/person</div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                            <line x1="6" y1="1" x2="6" y2="4"/>
+                            <line x1="10" y1="1" x2="10" y2="4"/>
+                            <line x1="14" y1="1" x2="14" y2="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="experience-title">Coffee Farm Experience</h3>
+                    <p class="experience-description">
+                        From bean to cup - learn about our sustainable coffee cultivation and enjoy tastings of our award-winning single-origin coffee.
+                    </p>
+                    <div class="experience-price">Starting at $65/person</div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="experience-title">Wellness Retreat</h3>
+                    <p class="experience-description">
+                        Yoga sessions, meditation by our infinity pool, and spa treatments using organic, locally-sourced ingredients.
+                    </p>
+                    <div class="experience-price">Starting at $120/person</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Section -->
+    <section id="restaurant" class="restaurant-section">
+        <div class="container">
+            <div class="restaurant-grid">
+                <div class="restaurant-content">
+                    <h2 class="section-title">Farm-to-Table Excellence</h2>
+                    <div class="restaurant-text">
+                        <p>
+                            Our restaurant celebrates Costa Rica's rich culinary heritage with a modern, sophisticated approach. Every dish tells a story of local tradition, featuring ingredients sourced directly from our property and neighboring farms.
+                        </p>
+                        <p>
+                            From eggs gathered fresh from our free-range chickens to coffee roasted from beans grown on our land, each meal is a testament to sustainable, authentic cuisine that honors both flavor and environment.
+                        </p>
+                        <p>
+                            Our chef crafts seasonal menus that showcase the best of Costa Rican gastronomy, paired with stunning views of the Turrialba landscape.
+                        </p>
+                    </div>
+                    <button class="btn-primary">View Menu & Reserve</button>
+                </div>
+                <div class="restaurant-image">
+                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Farm to table dining">
+                    <div class="restaurant-badge">
+                        <div class="badge-title">Fresh Daily</div>
+                        <div class="badge-subtitle">From Our Farm</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience the Beauty</h2>
+                <p class="section-description">
+                    Immerse yourself in the stunning landscapes and luxury amenities that await you at Hotel Rivel.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1450363/pexels-photo-1450363.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1450372/pexels-photo-1450372.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1450394/pexels-photo-1450394.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1134166/pexels-photo-1134166.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1134176/pexels-photo-1134176.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Gallery image 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Guest Experiences</h2>
+                <p class="section-description">
+                    Hear from travelers who discovered their ultimate reset at Hotel Rivel
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "The most transformative experience of my life. The combination of luxury and authentic local culture created memories I'll treasure forever."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Sarah Johnson</div>
+                        <div class="author-location">New York, USA</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Hotel Rivel exceeded every expectation. The staff's warmth, the incredible food, and the stunning nature made this the perfect retreat."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Marco Silva</div>
+                        <div class="author-location">São Paulo, Brazil</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "A true sanctuary. The peaceful atmosphere and beautiful accommodations provided exactly the reset I needed."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Emma Thompson</div>
+                        <div class="author-location">London, UK</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Plan Your Visit</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <div>
+                                <h3>Location</h3>
+                                <p>
+                                    Turrialba, Cartago Province<br>
+                                    Costa Rica, Central America
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <div>
+                                <h3>Reservations</h3>
+                                <p>
+                                    +506 2556-1234<br>
+                                    Available 24/7 for your convenience
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <div>
+                                <h3>Email</h3>
+                                <p>
+                                    reservations@hotelrivel.com<br>
+                                    info@hotelrivel.com
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>Follow Our Journey</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h3 class="form-title">Send us a Message</h3>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" class="form-input">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input type="text" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4" class="form-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                        <div>
+                            <h3>Hotel Rivel</h3>
+                            <p>Restaurant & Nature Retreat</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Experience the ultimate reset in Costa Rica's most authentic luxury nature retreat. 
+                        Pura Vida awaits you.
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Hotel Rivel. All rights reserved. A non-profit organization proudly operated by Costa Ricans.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#accommodations">Accommodations</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#restaurant">Restaurant</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>+506 2556-1234</li>
+                        <li>reservations@hotelrivel.com</li>
+                        <li>Turrialba, Costa Rica</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
